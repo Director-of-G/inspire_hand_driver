@@ -1,4 +1,4 @@
-#!/home/jyp/research/key_research/inspire_hand_ws/.venv/bin/python
+#!/home/jyp/anaconda3/envs/grasp/bin/python
 
 import os
 import sys
